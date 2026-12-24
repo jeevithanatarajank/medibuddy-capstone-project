@@ -1,0 +1,10 @@
+MEDIBUDDY INSURANCE CAPSTONE PROJECT
+------------------------------------
+Dataset records: 1338
+Training records: 1070
+Testing records: 268
+Best Model: Tuned Random Forest Regression
+MAE: 2483.1006428070878
+RMSE: 4571.165831562823
+R2 Score: 0.8529489488788706
+Sample Customer Prediction: INR 4501.82
